@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>国产 AI 大白话指南</title>
+<meta name="description" content="写给普通人，主打日常对话用法，别盲目跟风 Agent。">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="lib/vue.css">
+<style>
+  :root{
+    --theme-color:#2f7d5d;
+  }
+  body{ -webkit-font-smoothing:antialiased; }
+  .sidebar{ width:280px; }
+  .sidebar ul li a{ font-size:14.5px; }
+  .markdown-section{
+    max-width: 780px;
+    font-size: 16px;
+    line-height: 1.9;
+    color:#333;
+  }
+  .markdown-section h1{
+    font-size: 1.85rem;
+    padding-bottom:.5rem;
+    border-bottom: 2px solid #eef2f0;
+  }
+  .markdown-section h2{
+    font-size: 1.35rem;
+    margin-top: 2.2rem;
+  }
+  .markdown-section p{ margin: 1rem 0; }
+  .markdown-section blockquote{
+    border-left: 4px solid var(--theme-color);
+    background:#f6faf8;
+    padding: 10px 16px;
+    color:#444;
+    border-radius: 0 6px 6px 0;
+  }
+  .markdown-section table{ display:table; width:100%; }
+  .markdown-section code{
+    background:#f4f6f5;
+    border-radius:4px;
+    padding:2px 6px;
+    font-size:.9em;
+  }
+  .markdown-section pre{ border-radius:8px; }
+  /* 顶部进度条 */
+  #progress{
+    position:fixed;top:0;left:0;height:3px;width:0;
+    background:var(--theme-color);z-index:99;transition:width .1s;
+  }
+  /* 页脚 */
+  .site-footer{
+    margin-top:3rem;padding:1.6rem 0;
+    border-top:1px solid #eef2f0;
+    font-size:13px;color:#8a8a8a;text-align:center;line-height:1.9;
+  }
+  .site-footer a{ color:var(--theme-color);text-decoration:none; }
+  .site-footer a:hover{ text-decoration:underline; }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div id="app">加载中…</div>
+
+<script>
+  window.$docsify = {
+    name: '国产 AI 大白话指南',
+    repo: '',
+    loadSidebar: true,
+    subMaxLevel: 2,
+    auto2top: true,
+    homepage: 'README.md',
+    executeScript: true,
+    copyCode: {
+      buttonText: '复制',
+      errorText: '失败',
+      successText: '已复制'
+    },
+    search: {
+      placeholder: '搜索书里的内容…',
+      noData: '没找到相关内容',
+      depth: 3
+    },
+    pagination: {
+      previousText: '上一篇',
+      nextText: '下一篇',
+      crossChapter: true,
+      crossChapterText: true
+    },
+    footer: {
+      copy: '国产 AI 大白话指南 · 写给普通人',
+      pre: '<hr>',
+      style: 'text-align:center;color:#999;font-size:13px;margin:2rem 0;'
+    }
+  };
+</script>
+
+<!-- 本地资源，不依赖任何 CDN，断网也能跑 -->
+<script src="lib/docsify.min.js"></script>
+<script src="lib/search.min.js"></script>
+
+<script>
+  // 阅读进度条
+  window.addEventListener('scroll', function () {
+    var h = document.documentElement;
+    var pct = h.scrollTop / (h.scrollHeight - h.clientHeight) * 100;
+    document.getElementById('progress').style.width = (pct || 0) + '%';
+  });
+</script>
+</body>
+</html>

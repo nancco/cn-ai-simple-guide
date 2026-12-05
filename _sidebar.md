@@ -1,0 +1,17 @@
+- [首页](README.md)
+- **正文**
+- [前言](preface.md)
+- [第一章 先搞懂：你和 AI 怎么配合](chapter1.md)
+- [第二章 国产四大 AI 怎么选](chapter2.md)
+- [第三章 提示词怎么写](chapter3.md)
+- [第四章 上手实战流程](chapter4.md)
+- [第五章 避坑大全](chapter5.md)
+- [第六章 几个实用小技巧](chapter6.md)
+- [第七章 忘事和限流怎么办](chapter7.md)
+- [第八章 名词小词典](chapter8.md)
+- **附录**
+- [附录 A 工具速查表](appendix-a.md)
+- [附录 B 提示词模板合集](appendix-b.md)
+- [附录 C 官方入口](appendix-c.md)
+- [附录 D 应急快速手册](appendix-d.md)
+- [进阶附页：Agent 使用规范](agent-advanced.md)
