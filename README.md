@@ -36,3 +36,7 @@
 2. 提示词套公式：**背景 + 目标 + 要求 + 格式**。
 3. 所有 AI 都会编内容，数字、代码、引用、事实必须自己核一遍。
 4. Agent 不是必修课，先把普通对话用熟。
+
+## 🐙 联系
+email：ycccc1210@163.com
+GitHub 仓库 [https://github.com/nancco/China-ai-simple-guide](https://github.com/nancco/China-ai-simple-guide)
