@@ -40,4 +40,4 @@
 ## 🐙 联系
 email：ycccc1210@163.com
 
-GitHub 仓库 [https://github.com/nancco/cn-ai-simple-guide](https://github.com/nancco/cn-ai-simple-guide)
+GitHub 仓库 [cn-ai-simple-guide](https://github.com/nancco/cn-ai-simple-guide)
